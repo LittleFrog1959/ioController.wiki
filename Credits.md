@@ -11,3 +11,6 @@ I used Brian Oakley's original answer and not the destroy/replace version propos
 The colour names that tkInter allows can be viewed quite nicely here;
 http://www.science.smith.edu/dftwiki/index.php/Color_Charts_for_TKinter
 
+The pop up menu was based on this;
+https://stackoverflow.com/questions/12014210/tkinter-app-adding-a-right-click-context-menu
+
