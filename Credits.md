@@ -1,6 +1,10 @@
 I don't really know what I'm doing...  Most of the design and code came from the following sources;
+
 I got started with git using this;
 https://projects.raspberrypi.org/en/projects/getting-started-with-git/4
+
+Wiki markdown hints are here;
+https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax
 
 The I/O part of the project is based on AB Electronics boards, for example this;
 https://www.abelectronics.co.uk/p/54/io-pi-plus
@@ -17,22 +21,22 @@ The pop up menu was based on this;
 https://stackoverflow.com/questions/12014210/tkinter-app-adding-a-right-click-context-menu
 
 The TCP/IP interface ideas came from a lot of places and experience from previous projects.  Here's the ones that I can find/remember;
-The basic idea of running a TCP server came from here;
+* The basic idea of running a TCP server came from here;
 https://pymotw.com/2/socket/tcp.html
 
-The idea for using ".after" to check if there's anything going on came from here;
+* The idea for using ".after" to check if there's anything going on came from here;
 https://stackoverflow.com/questions/459083/how-do-you-run-your-own-code-alongside-tkinters-event-loop
 
-The problem of checking the difference between no data and a client that closes was described and resolved using this;
+* The problem of checking the difference between no data and a client that closes was described and resolved using this;
 https://stackoverflow.com/questions/16745409/what-does-pythons-socket-recv-return-for-non-blocking-sockets-if-no-data-is-r
 
-The problem of reusing the same TCP port directly after closing it was (basically) fixed using this;
+* The problem of reusing the same TCP port directly after closing it was (basically) fixed using this;
 https://stackoverflow.com/questions/6380057/python-binding-socket-address-already-in-use
 
-The above only fixes the problem when a client disconnects...  There is a problem remaining regarding a naughty server that does not disconnect before I stop the program.  I'll fix this at some point.
+  - The above only fixes the problem when a client disconnects...  There is a problem remaining regarding a naughty server that does not disconnect before I stop the program.  I'll fix this at some point.
 
-The problem of accept blocking was fixed using this;
+* The problem of accept blocking was fixed using this;
 https://stackoverflow.com/questions/5308080/python-socket-accept-nonblocking
 But note that I didn't use the select method...  I just plonked a setblocking () in the code before the accept.
 
-This does not fix another problem that following an accept, the actual receive blocks.  I fixed that by just playing with the same technique above on the object created when the accept happens.
+  - This does not fix another problem that following an accept, the actual receive blocks.  I fixed that by just playing with the same technique above on the object created when the accept happens.
