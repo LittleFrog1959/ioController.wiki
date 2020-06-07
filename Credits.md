@@ -1,15 +1,18 @@
 I don't really know what I'm doing...  Most of the design and code came from the following sources;
 
+# GIT
 I got started with git using this;
 https://projects.raspberrypi.org/en/projects/getting-started-with-git/4
 
 Wiki markdown hints are here;
 https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax
 
+# Hardware
 The I/O part of the project is based on AB Electronics boards, for example this;
 https://www.abelectronics.co.uk/p/54/io-pi-plus
 This leads to pages on how to build their opto-isolator input board and relay output board
 
+# tkInter
 How to create multiple forms on a single tkInter window
 https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter
 I used Brian Oakley's original answer and not the destroy/replace version proposed by Stevoisiak.  This is because I want to keep all the pages running and just select which one is displayed; I don't want only one to be working (the others being destroyed).
@@ -20,6 +23,7 @@ http://www.science.smith.edu/dftwiki/index.php/Color_Charts_for_TKinter
 The pop up menu was based on this;
 https://stackoverflow.com/questions/12014210/tkinter-app-adding-a-right-click-context-menu
 
+# TCP/IP
 The TCP/IP interface ideas came from a lot of places and experience from previous projects.  Here's the ones that I can find/remember;
 * The basic idea of running a TCP server came from here;
 https://pymotw.com/2/socket/tcp.html
