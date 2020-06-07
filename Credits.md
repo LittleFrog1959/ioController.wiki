@@ -7,6 +7,9 @@ https://projects.raspberrypi.org/en/projects/getting-started-with-git/4
 Wiki markdown hints are here;
 https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax
 
+Removing the need to enter username & password every time I push;
+https://stackoverflow.com/questions/8588768/how-do-i-avoid-the-specification-of-the-username-and-password-at-every-git-push
+
 # Hardware
 The I/O part of the project is based on AB Electronics boards, for example this;
 https://www.abelectronics.co.uk/p/54/io-pi-plus
