@@ -1,6 +1,8 @@
 I don't really know what I'm doing...  Most of the design and code came from the following sources;
+I got started with git using this;
+https://projects.raspberrypi.org/en/projects/getting-started-with-git/4
 
-AB Electronics boards
+The I/O part of the project is based on AB Electronics boards, for example this;
 https://www.abelectronics.co.uk/p/54/io-pi-plus
 This leads to pages on how to build their opto-isolator input board and relay output board
 
