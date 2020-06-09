@@ -36,14 +36,14 @@ exec iName[0]="dog"
 As soon as the client connects, the IO Controller starts outputing information.  The information is sent every second but also when ever an input changes state.
 
 The information contains;
-* Boards connected (1 -4)
-* Pins on each board ( hard coded to 16 right now)
-* output states
-* output forces
-* output names
-* input states
-* input forces
-* input names
+* Input boards connected (1 -4)
+* Output boards connected (1 -4)
+* Output states
+* Output forces
+* Output names
+* Input states
+* Input forces
+* Input names
 
 Here's an example of Data Port output;
 ```
