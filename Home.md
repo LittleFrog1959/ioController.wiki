@@ -8,7 +8,7 @@ This repo holds the code and development notes for an I/O controller I'm buildin
 # Basic idea
 The basic idea behind the I/O Controller is that you use this device (or a number of these devices) to act as an interface to the real world from a single Test Controller.  The Test Controller connects as a TCP/IP client to two separate ports on the IO Controller;
 
-* Command port.  This send commands; Test Controller -> IO Controller
+* Control port.  This send commands; Test Controller -> IO Controller
 * Data port.  This sends information (like IO states) IO Controller -> Test Controller
 
 There are a total of 64 inputs and 64 outputs in each IO Controller.  Each pin can be in a state of "on" or "off".  You can force I/O to be "Force on", "Force off" or "Live" from either the Data Port or the Touch Screen.  The rules around this are simple but slightly different for inputs and outputs.
