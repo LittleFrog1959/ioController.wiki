@@ -23,7 +23,7 @@ If you "force on" an output then it will be turned on _no matter what the state 
 Forcing a pin on or off will alter the information sent through the Data Port but otherwise, there is no actual overriding of anything in the IO Controller.  It's up to the Test Controller if it uses the force information to affect test operation.
 
 # Hardware
-I've not bothered with a wiring diagram or even a block diagram...  Here are some photos of what it looks like together with some notes.  There's a simple parts list 
+I've not bothered with a wiring diagram or even a block diagram...  Here are some photos of what it looks like together with some notes.  There's a simple parts list [here](https://github.com/LittleFrog1959/ioController/wiki/Parts-list)
 
 ## Front panel
 ![Front panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2964.JPG)
