@@ -12,7 +12,7 @@ In Python there are not really what I call "constants" (global scope and immutab
 As above but I put everything in here that has to be global....  These values to get written to while the program us running.  variable are referred to like g.variableName.
 
 # Logging
-This is a separate file containing a single class that handles logging.  A new log file is started every time the program starts.  Name is basically the date/ytime.  Old log files are deleted and a symbolic link is made to the current log file just so the current one is always at a consistent place.  You can get a real time output of this using
+This is a separate file containing a single class that handles logging.  A new log file is started every time the program starts.  Name is basically the date/time.  Old log files are deleted and a symbolic link is made to the current log file just so the current one is always at a consistent place.  You can get a real time output of this using
 ```
 tail -F log.log
 ```
