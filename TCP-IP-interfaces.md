@@ -9,31 +9,35 @@ Starts and stops a simple rotating test.  Toggles each pin between "force on" an
 ## exec (you're going to hate this)
 You can write to the Python program directly using this command...  Here are some examples;
 ```
-exec oState[0][15] = 'on'
+exec g.oState[0][15] = 'on'
 ```
 Turns on the last pin on the first board.
 ```
-exec oForce[0][0] = 'force on'
+exec g.oForce[0][0] = 'force on'
 ```
 Forces on the first pin on the first board.
 ```
-exec iName[0][0] = "High level"
+exec g.iName[0][0] = "High level"
 ```
 Sets a new name for the first input pin on the first board.
 ```
-exec iName[0] = ["name0", "name1",........"name15]
+exec g.iName[0] = ["name0", "name1",........"name15]
 ```
 Sets a name for the whole row of 16 inputs.
 
 Clearly you can do a lot of damage if you screw this up.  The program rejects syntactically incorrect commands but will accept any valid python command...  Here's some that would really mess the program up;
 ```
-# Bad command
-exec iName[0]="dog"
+# Bad commands
+# Redefine a list used in the program completely screws it up
+exec g.iName[0]='dog'
+# Declaring a variable for no reason
+exec thisDoesNotExist = '13'
+# Deleting the contents of your working directory (I've not actually tried this; does it work?)
+exec os.system ('rm *')
 ```
-
 # Data interface (TCP/IP port 10001)
 
-As soon as the client connects, the IO Controller starts outputing information.  The information is sent every second but also when ever an input changes state.
+As soon as the client connects, the IO Controller starts outputting information.  The information is sent every second but also when ever an input changes state.  The inputs are read roughly 10 times a second.
 
 The information contains;
 * Input boards connected (1 -4)
