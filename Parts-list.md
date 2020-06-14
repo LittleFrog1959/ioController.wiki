@@ -2,10 +2,10 @@ Here's a really rough parts list.  I've done my best to remember what I used but
 
 |Qty|Description|Supplier|P/N|Notes|
 |---|-----------|--------|---|-----|
-|Enclosure<td colspan=4>
+||Enclosure||||
 |1  |4U 19" rack mounting enclosure|RS|1 |
 |1  |Base Plate.  3mm Aluminium 500mm * 500mm Cut to size on Allan's bandsaw|eBay|  |2|
-|<td colspan=5>Front Panel
+||Front Panel||||
 |1  |Touch Screen|Pi Hut|   |   |
 
 1. The enclosure is just about good enough.  The assembly drawings give you a clue but are really poor.  You've got to get all the bits out and figure it out before doing anything.  Not sure why you get an extra back panel.
