@@ -2,7 +2,7 @@ Here's a really rough parts list.  I've done my best to remember what I used but
 
 |Qty|Description|Supplier|P/N|Notes|
 |---|-----------|--------|---|-----|
-|<td colspan=4>Enclosure
+|Enclosure<td colspan=4>
 |1  |4U 19" rack mounting enclosure|RS|1 |
 |1  |Base Plate.  3mm Aluminium 500mm * 500mm Cut to size on Allan's bandsaw|eBay|  |2|
 |<td colspan=5>Front Panel
