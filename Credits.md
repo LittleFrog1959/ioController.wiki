@@ -40,7 +40,7 @@ https://stackoverflow.com/questions/16745409/what-does-pythons-socket-recv-retur
 * The problem of reusing the same TCP port directly after closing it was (basically) fixed using this;
 https://stackoverflow.com/questions/6380057/python-binding-socket-address-already-in-use
 
-  - The above only fixes the problem when a client disconnects...  There is a problem remaining regarding a naughty server that does not disconnect before I stop the program.  I fixed this in two parts but the basic idea is to get the server to close the connection with the client when the program is going to shut down...  Firstly you have to invoke a tkInter protocol when the program is going to close, then within that protocol you have to close all the open connections.  Credit to this https://stackoverflow.com/questions/6380057/python-binding-socket-address-already-in-use but there are actually two key bits of information here; do the REUSE thing but also make sure you do it before you bind.
+  - The above only fixes the problem when a client disconnects...  There is a problem remaining regarding a naughty server that does not disconnect before I stop the program.  I fixed this in two parts but the basic idea is to get the server to close the connection with the client when the program is going to shut down...  Firstly you have to invoke a tkInter protocol when the program is going to close, then within that protocol you have to close all the open connections.  There is actually two key bits of information in that credit I quoted... Yes, do the REUSE thing _but_ also make sure you do it before you bind.
 
 * The problem of accept blocking was fixed using this;
 https://stackoverflow.com/questions/5308080/python-socket-accept-nonblocking
