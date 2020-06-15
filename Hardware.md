@@ -1,4 +1,3 @@
-# Hardware
 I've not bothered with a wiring diagram or even a block diagram...  Here are some photos of what it looks like together with some notes.  There's a simple parts list [here](https://github.com/LittleFrog1959/ioController/wiki/Parts-list)
 
 ## Front panel
