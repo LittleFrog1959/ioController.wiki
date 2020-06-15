@@ -43,6 +43,10 @@ Bottom left of the display you can see 4 labels that change background colour as
 * I/O.  Toggles state every time the PIO boards are scanned.  This is a bit of a silly comfort thing that I think I'll remove as the boards are really being scanned 10 times faster than this would indicate!
 * Test.  Turns green when a test is running.
 
+The Touch Screen mounting is a bit of a problem.  I used 2.5mm screws as shown on the photo below;
+
+![Touch Screen mounting](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2973.JPG)
+
 ## Back panel
 ![Back panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2965.JPG)
 
