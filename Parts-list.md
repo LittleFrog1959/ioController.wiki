@@ -12,11 +12,11 @@ Here's a really rough parts list.  I've done my best to remember what I used but
 |1  |4U 19" rack mounting enclosure|RS| |1|
 |1  |Base Plate.  3mm Aluminium 500mm * 500mm Cut to size on Allan's bandsaw|eBay|  |2|
 ||Front Panel||||
-|1  |Touch Screen|Pi Hut|MMP-1442|   |
-|4  |2.5mm screws with pairs of nuts|||3|
-|1  |Flexiable HDMI cable|Pi Hut| | |
-|1  |Micro HDMI connector|Pi Hut| | |
-|1  |Full size HDMI connector|Pi Hut|||
+|1  |Touch Screen |Pi Hut |MMP-1442 |   |
+|4  |2.5mm screws with pairs of nuts |||3 |
+|1  |Flexiable HDMI cable|Pi Hut |ADA3561 | |
+|1  |Micro HDMI connector|Pi Hut|ADA3557 | |
+|1  |Full size HDMI connector|Pi Hut|ADA3549 ||
 |1  |USB A-Type to micro USB cable||||
 ||Internals - PSU and distribution||||
 ||Internals - RPi, PIO Boards and directly connected cables||||
