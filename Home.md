@@ -13,6 +13,8 @@ The basic idea behind the I/O Controller is that you use this device (or a numbe
 
 There are a total of 64 inputs and 64 outputs in each IO Controller.  Each pin can be in a state of "on" or "off".  You can force I/O to be "Force on", "Force off" or "Live" from either the Data Port or the Touch Screen.  The rules around this are simple but slightly different for inputs and outputs.
 
+The Test Controller (not part of this repo) implements a mimic of the real-world and can be made to enact different scenarios thereby testing system functionality.  The Test Controller itself is directed to carry out these different scenarios under the direction of an automated test program called "Robot Framework".
+ 
 ## No force
 Without a force being in place on a pin you see "live" on the main display page for each pin.  The state of that pin is simply reflected as being on/off on the main display page.  If it's on then the pin is red.  Outputs can be changed state using the Data Port using a simple command.
 
