@@ -3,8 +3,8 @@ Here's a really rough parts list.  I've done my best to remember what I used but
 |Qty|Description|Supplier|P/N|Notes|
 |---|-----------|--------|---|-----|
 |   |General||||
-|1  |Matt Red hook up wire|RS||||
-|1  |Matt Black hook up wire|RS||||
+|1  |Matt Red hook up wire|RS|872-5280||
+|1  |Matt Black hook up wire|RS|872-5274||
 |-  |Single boot lace ferrules|RS||||
 |-  |Double boot lace ferrules|RS||||
 ||Enclosure||||
@@ -19,6 +19,7 @@ Here's a really rough parts list.  I've done my best to remember what I used but
 |1  |Full size HDMI connector|Pi Hut|ADA3549 ||
 |1  |USB A-Type to micro USB cable||||
 ||Internals - PSU and distribution||||
+|   |Fuse Terminal |RS|823-9540||  
 ||Internals - RPi, PIO Boards and directly connected cables||||
 ||Internals - AB Electronics Input Boards (4 off)||||
 ||Internals - AB Electronics Output Boards (4 off)||||
