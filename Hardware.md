@@ -55,7 +55,7 @@ Three of the four USB ports on the RPi4 are carried to the back panel using A-B 
 
 Similarly, the Ethernet connection is passed to the back panel using a short RJ45 - RJ45 cable.
 
-The Power Connector is a bit of a problem...  It has to be inserted and then rotated...  It's working loose already and I don't think there is any mechanical keying on hte socket body to help stop this...  Not sure I like these types but we'll see.
+The Power Connector is a bit of a problem...  It has to be inserted and then rotated...  It's working loose already and I don't think there is any mechanical keying on the socket body to help stop this...  Not sure I like these types but we'll see.
 
 ![Inside from the right](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2963.JPG)
 
