@@ -23,6 +23,8 @@ The top row of connectors receive inputs.  The bottom row, outputs.  Only the fi
 Mains in top right, to the left of that we have Ethernet....  Then 4 off USB connections below.  These are simply presenting the ports on the RPi 4.  Actually only 3 of these are connected as the 4th USB connection on the RPi4 is used internally for the touch screen.
 
 You might notice that there's a little keyboard dongle connected to one of the USB sockets.  This is for development only; it won't be needed in normal operation.
+
+Underneath all the gubbins is a 3mm Aluminimum mounting plate.  And here's a terrible drilling sheet I did for the holes required to mount everything.  Sorry about the quality....  There's a lock down on don't you know! (Which is lame but not as bad as the one about driving a car to test your eye sight).
  
 # Inside
 ![Inside from the left](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2962.JPG)
