@@ -45,8 +45,10 @@ Here's a sketch showing the cable colours going to each of the Relay / Opto boar
 
 ![Plan and cable allocation](https://github.com/LittleFrog1959/ioController/blob/master/photos/Plan.png)
 
-The cable colours are shown on this table
+The cable colours used by the back panel mounting 38 way connectors are shown on this table
 ![Cable cores](https://github.com/LittleFrog1959/ioController/blob/master/photos/cableCores.png)
+
+As you can see, each output and each input are taken separately to the connector.  This might be a waste of pins but it gives maximum flexibility in the way that they're hooked up to the Device Unit Test.  You migth also notice that I've brought out 12VDC power and Protective Earth.  Not sure if I'll use these, but they use up spare pins.
 
 ### Other connections to the RPi 4
 You can see just about every part from here... Note the flexiable HDMI cable...  It's made from parts produced by AdaFruit (I think) and sold in the UK but PiHut.
