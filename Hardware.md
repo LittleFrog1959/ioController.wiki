@@ -1,26 +1,57 @@
-I've not bothered with a wiring diagram or even a block diagram...  Here are some photos of what it looks like together with some notes.  There's a simple parts list [here](https://github.com/LittleFrog1959/ioController/wiki/Parts-list)
+I've not bothered with a wiring diagram or even a block diagram...  There's a simple parts list [here](https://github.com/LittleFrog1959/ioController/wiki/Parts-list)
 
-## Front panel
-![Front panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2964.JPG)
+# Front panel
+Here's a rather dull picture the front panel which is 4U high, 19" rack mounting.
+
+![Front Panel General](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2977.JPG)
 
 The front panel only features a single item; a touch screen.  Here's a display showing (what I regard as being) the main screen.
+
+![Front panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2964.JPG)
 
 The Touch Screen mounting is a bit of a problem.  I used 2.5mm screws as shown on the photo below;
 
 ![Touch Screen mounting](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2973.JPG)
 
-## Back panel
+# Back panel
 ![Back panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2965.JPG)
 
 The top row of connectors receive inputs.  The bottom row, outputs.  Only the first 4 columns from the left are used; the 5th being spare.
 
 Mains in top right, to the left of that we have Ethernet....  Then 4 off USB connections below.  Only 3 of these are actually connected as the 4th USB connection on the Pi is used internally for the touch screen.
  
-## Inside
+# Inside
 ![Inside from the left](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2962.JPG)
+
+## PSU and power distribution
 
 You can see the PSU which provides +5VDC, +12VDC and -12VDC (not used).  These supplies feed to rows of fuse terminals which then give power to the RPi, PIO boards, relay boards and the I/O connectors.
 
+Here's a table of fuse duty and ratting.
+
+![Fuses](https://github.com/LittleFrog1959/ioController/blob/master/photos/fuses.png)
+
+Each SAK series fused terminal carries both the supply and 0V.  The supply side is bissed together using comb.
+
+## Raspberry Pi 4 and PIO boards
+As you can see, there is a single RPi 4 with 4M RAM.  This is connected to a separate stack of 4 off AB Electronics PIO Boards using a 40 way ribbon cable.  The ribbon cable connector at the PIO board end gets in the way of the mounting which means that all those boards are only supported by 2 off 2.5mm hex spacers (also from AB Electronics).  The other three boards use all 4 mounting points.
+
+## Relay output and Opto input boards
+Here's a sketch showing the cable colours going to each of the Relay / Opto boards.
+
+![Plan and cable allocation](https://github.com/LittleFrog1959/ioController/blob/master/photos/Plan.png)
+
+## Rear panel connections
+
+Here's a sketch of the back panel just making clear connector numbering.
+
+![Rear panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/RearEle.png)
+
+The cable colours are shown on this table
+
+![Cable cores](https://github.com/LittleFrog1959/ioController/blob/master/photos/cableCores.png)
+
+### Other connections to the RPi 4
 You can see just about every part from here... Note the flexiable HDMI cable...
 ![Inside from the right](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2963.JPG)
 
