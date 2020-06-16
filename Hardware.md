@@ -51,6 +51,12 @@ The cable colours are shown on this table
 ### Other connections to the RPi 4
 You can see just about every part from here... Note the flexiable HDMI cable...  It's made from parts produced by AdaFruit (I think) and sold in the UK but PiHut.
 
+Three of the four USB ports on the RPi4 are carried to the back panel using A-B USB cables.  The back panel connectors themselves are B-A types so you end up with just the same connector on the back panel as you get on the RPi4 itself.
+
+Similarly, the Ethernet connection is passed to the back panel using a short RJ45 - RJ45 cable.
+
+The Power Connector is a bit of a problem...  It has to be inserted and then rotated...  It's working loose already and I don't think there is any mechanical keying on hte socket body to help stop this...  Not sure I like these types but we'll see.
+
 ![Inside from the right](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2963.JPG)
 
-Just another view....  Oh there's a plastic bag in the foreground and an EPROM eraser in the background...  Sorry about that :).
+Oh there's a plastic bag in the foreground and an EPROM eraser in the background...  Sorry about that :).
