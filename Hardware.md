@@ -20,7 +20,9 @@ The top row of connectors receive inputs.  The bottom row, outputs.  Only the fi
 
 ![Rear panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/RearEle.png)
 
-Mains in top right, to the left of that we have Ethernet....  Then 4 off USB connections below.  Only 3 of these are actually connected as the 4th USB connection on the Pi is used internally for the touch screen.
+Mains in top right, to the left of that we have Ethernet....  Then 4 off USB connections below.  These are simply presenting the ports on the RPi 4.  Actually only 3 of these are connected as the 4th USB connection on the RPi4 is used internally for the touch screen.
+
+You might notice that there's a little keyboard dongle connected to one of the USB sockets.  This is for development only; it won't be needed in normal operation.
  
 # Inside
 ![Inside from the left](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2962.JPG)
