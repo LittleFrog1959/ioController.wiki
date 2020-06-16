@@ -31,11 +31,11 @@ You might notice that there's a little keyboard dongle connected to one of the U
 
 You can see the PSU which provides +5VDC, +12VDC and -12VDC (not used).  These supplies feed to rows of fuse terminals which then give power to the RPi, PIO boards, relay boards and the I/O connectors.
 
-Here's a table of fuse duty and ratting.
+Here's a table of fuse duty and rating.
 
 ![Fuses](https://github.com/LittleFrog1959/ioController/blob/master/photos/fuses.png)
 
-Each SAK series fused terminal carries both the supply and 0V.  The supply side is bissed together using comb.
+Each SAK series fused terminal carries both the supply and 0V.  The supply side is bussed together using comb.
 
 ## Raspberry Pi 4 and PIO boards
 As you can see, there is a single RPi 4 with 4M RAM.  This is connected to a separate stack of 4 off AB Electronics PIO Boards using a 40 way ribbon cable.  The ribbon cable connector at the PIO board end gets in the way of the mounting which means that all those boards are only supported by 2 off 2.5mm hex spacers (also from AB Electronics).  The other three boards use all 4 mounting points.
