@@ -16,7 +16,9 @@ The Touch Screen mounting is a bit of a problem.  I used 2.5mm screws as shown o
 # Back panel
 ![Back panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2965.JPG)
 
-The top row of connectors receive inputs.  The bottom row, outputs.  Only the first 4 columns from the left are used; the 5th being spare.
+The top row of connectors receive inputs.  The bottom row, outputs.  Only the first 4 columns from the left are used; the 5th being spare.  Here's a sketch of the back panel just making clear connector numbering.
+
+![Rear panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/RearEle.png)
 
 Mains in top right, to the left of that we have Ethernet....  Then 4 off USB connections below.  Only 3 of these are actually connected as the 4th USB connection on the Pi is used internally for the touch screen.
  
@@ -41,18 +43,12 @@ Here's a sketch showing the cable colours going to each of the Relay / Opto boar
 
 ![Plan and cable allocation](https://github.com/LittleFrog1959/ioController/blob/master/photos/Plan.png)
 
-## Rear panel connections
-
-Here's a sketch of the back panel just making clear connector numbering.
-
-![Rear panel](https://github.com/LittleFrog1959/ioController/blob/master/photos/RearEle.png)
-
 The cable colours are shown on this table
-
 ![Cable cores](https://github.com/LittleFrog1959/ioController/blob/master/photos/cableCores.png)
 
 ### Other connections to the RPi 4
-You can see just about every part from here... Note the flexiable HDMI cable...
+You can see just about every part from here... Note the flexiable HDMI cable...  It's made from parts produced by AdaFruit (I think) and sold in the UK but PiHut.
+
 ![Inside from the right](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2963.JPG)
 
 Just another view....  Oh there's a plastic bag in the foreground and an EPROM eraser in the background...  Sorry about that :).
