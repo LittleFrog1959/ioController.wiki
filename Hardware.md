@@ -35,9 +35,9 @@ Can you make head or tail of that?  Me neither.
 
 ## PSU and power distribution
 
-You can see the PSU which provides +5VDC, +12VDC and -12VDC (not used).  These supplies feed to rows of fuse terminals which then give power to the RPi, PIO boards, relay boards and the I/O connectors.
+You can see the PSU which provides +5VDC, +12VDC and -12VDC (not used).  One thing to watch out for is that the PSU is supplied without connectors/cables, these have to be ordered separately.  I found the pre-made assemblies just the right length.  The PSU outputs feed to rows of fuse terminals which then give power to the RPi4, PIO boards, relay boards and the I/O connectors.
 
-Here's a table of fuse duty and rating.
+Here's a table of fuse duty and rating.  I used Anti-surge type T fuses; no reason for this selection to be honest, just seemed reasonable.
 
 ![Fuses](https://github.com/LittleFrog1959/ioController/blob/master/photos/fuses.png)
 
