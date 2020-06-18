@@ -22,7 +22,13 @@ If you want to change the state of an output then connect to the Control Port (p
 ```
 exec g.oState[0][9] = 'on'
 ```
-Will turn on the 10th output on the first output connector (Output pins numbered from zero).  There are more examples of commands that you might want to issue .
+Will turn on the 10th output on the first output connector (Output pins numbered from zero).  There are more examples of commands that you might want to issue [here](https://github.com/LittleFrog1959/ioController/wiki/08-TCP-IP-interfaces).
 
 # Making life a little bit easier
+
+It could be that you want to force an output on or off no matter what the current live state.  To do this either use the UI or send a command through the Control Port.  Similarly you can force the state of an input.
+
+By default I/O has a simple name like "O0,0" (for the first output on the first board).  You can change this to something more meaningful by issuing a command from the Control Port.
+
+It might be useful to group inputs and/or outputs together to represent a particular field device.   This is possible using the row IO page, see detals 
 
