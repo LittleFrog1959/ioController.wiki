@@ -21,5 +21,8 @@ I0,0
 # high level
 +High level detector
 O0,1
+
+# The following line will stop processing of the file;
+abort
 ```
 Because this page is created as the program starts, it can grow in an unpredictable way (!) and some practice might be needed to get the best from it.  Or just don't bother with it at all; it's up to you.
