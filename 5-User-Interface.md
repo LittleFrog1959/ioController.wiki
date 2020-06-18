@@ -1,6 +1,7 @@
 These units only do anything useful as part of a large scheme involving a Test Controller which runs Robot Framework.  Indeed, the IO Controller is really expected to operate unattended.  There are 3 User Interface pages;
 
 |Name | Notes|
+|-----|------|
 |Main Page| A tabular grid of each input and output point|
 |Row I/O Page| A grouping of input and output pins arranged to represent the real world (e.g. Pump control and status)|
 |Message Page| Alarms, debug messages and other information that might be of use to the user|
