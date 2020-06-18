@@ -5,7 +5,7 @@ There's a whole world out there of clever configuration options for the RPi4... 
 
 # You will need
 1. A built IO Controller including a RPi and SD-Card
-1. An account on GitHub
+1. (Optional) An account on GitHub
 1. An internet connection
 1. A PC running Windows 10.  It must have an SD Card slot.  You can use Linux but I don't know some of the commands to use.
 1. SD-Card formatter
