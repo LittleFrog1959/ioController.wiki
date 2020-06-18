@@ -1,4 +1,4 @@
-These units only do anything useful as part of a large scheme involving a Test Controller which runs Robot Framework.  Indeed, the IO Controller is really expected to operate unattended.  There are 3 User Interface pages;
+These units only do anything useful as part of a larger scheme involving a Test Controller which runs Robot Framework.  Indeed, the IO Controller is really expected to operate unattended.  That said, there are 3 User Interface pages to help with setting up and debugging;
 
 |Name | Notes|
 |-----|------|
@@ -15,7 +15,11 @@ Each button has a 3 row title comprising;
 * Any forces (live, force on or force off)
 * Name (free text but defaults to something sensible; e.g. "O1,1" is output on board one, pin one)
 
-If you click on an I/O pin then a little popup menu appears so you can change the "force".  You can click on "Messages" or "Row I/O" to take you to other screens that might be of use.
+If you click on an I/O pin then a little popup menu appears so you can change the "force" as shown in the photo below;
+
+![forcing a pin](https://github.com/LittleFrog1959/ioController/blob/master/photos/Forcing.png)
+
+At the bottom of the page you can see a couple of buttons.  Click on "Messages" or "Row I/O" to take you to other pages that might be of use.
 
 Bottom left of the display you can see 4 labels that change background colour as follows;
 * Command.  Turns green when the Command Port is connected to a client
@@ -24,5 +28,10 @@ Bottom left of the display you can see 4 labels that change background colour as
 * Test.  Turns green when a test is running.
 
 # Row I/O page
+![row IO page](https://github.com/LittleFrog1959/ioController/blob/master/photos/rowIO.png)
+Although the grid IO page might be good enough for your needs, sometimes (especially if you're using a couple of these units and/or you find remembering even the most simple level of indirection difficult) you might appreciate this page.  Without configuration, this page does not do anything.  You need to set up a file on the RPi4 called "rowIO.txt".  This file contains a list which controllers the order in which the I/O points are presented.  In addition you can have a title to name the group.
+
+The format of the rowIO.txt file is described .
 
 # Message Page
+I've not bothered to supply a screen shot of this page....  All that happens is that if there's an error in the program, you get a message here.
