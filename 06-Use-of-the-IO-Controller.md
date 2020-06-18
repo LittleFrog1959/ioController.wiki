@@ -5,12 +5,12 @@ The IO Controller is designed to run unattended without any need for configurati
 The whole point of the IO Controller is that it's going to be connected to a Device Under Test.  An output from the DUT would be connected to an input on the IO Controller and an input to the DUT would be connected to an output on the IO Controller.
 
 All the outputs are volt free contacts able to withstand the following;
-* &lt; 240VAC 50Hz
+* < 240VAC 50Hz
 * < 50VDC
 There is no transient suppression and so if you're going to drive inductive loads, you'd better fit some externally.
 
 All inputs are rated as follows;
-* >> 3VDC (eee, how do you do "greater than" in markdown?) and
+* &lt; 3VDC (eee, how do you do "greater than" in markdown?) and
 * < 24VDC
 
 Please don't try to use AC.  All of the inputs are fully floating so don't worry if you need to pick signals from odd ball places in field wiring.
