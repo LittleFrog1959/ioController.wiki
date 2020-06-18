@@ -71,4 +71,4 @@ The Power Connector is a bit of a problem...  It has to be inserted and then rot
 
 ![Inside from the right](https://github.com/LittleFrog1959/ioController/blob/master/photos/IMG_2963.JPG)
 
-Oh there's a plastic bag in the foreground and an EPROM eraser in the background...  Sorry about that :).
+Oh there's a plastic bag in the foreground and an EPROM eraser in the background...  Sorry about that :).  And while we're having a little confessional, I need to tell you that I hate the way that I can't get at the SD-Card on the RPi4.  This is going to be a problem one day.  I tried to bodge my way out of this using [these](https://thepihut.com/products/micro-sd-to-sd-extension-cable) but the RPi4 would not boot when it's connected.
