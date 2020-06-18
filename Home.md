@@ -1,1 +1,1 @@
-Phew!
+If you want an introduction to what this project's all about then I recommend that you take a look at the README.md file which is [here](https://github.com/LittleFrog1959/ioController).  This wiki is a collection of photos and notes I made while thinking about, implementing and then using the IO Controller.
