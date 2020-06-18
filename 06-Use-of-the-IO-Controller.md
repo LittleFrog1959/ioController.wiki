@@ -7,6 +7,7 @@ The whole point of the IO Controller is that it's going to be connected to a Dev
 All the outputs are volt free contacts able to withstand the following;
 * < 240VAC 50Hz
 * < 50VDC
+
 There is no transient suppression and so if you're going to drive inductive loads, you'd better fit some externally.
 
 All inputs are rated as follows;
