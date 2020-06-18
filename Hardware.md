@@ -43,10 +43,14 @@ Here's a table of fuse duty and rating.  I used Anti-surge type T fuses; no reas
 
 Each SAK series fused terminal carries both the supply and 0V.  The supply side is bussed together using comb.
 
-## Raspberry Pi 4 and PIO boards
-As you can see, there is a single RPi 4 with 4M RAM.  This is connected to a separate stack of 4 off AB Electronics PIO Boards using a 40 way ribbon cable.  The ribbon cable connector at the PIO board end gets in the way of the mounting which means that all those boards are only supported by 2 off 2.5mm hex spacers (also from AB Electronics).  The other three boards use all 4 mounting points.
+## Raspberry Pi4 and PIO boards
+As you can see, there is a single RPi4 with 4M RAM.  This is connected to a separate stack of 4 off AB Electronics PIO Boards using a 40 way ribbon cable.  The ribbon cable connector at the PIO board end gets in the way of the mounting which means that all those boards are only supported by 2 off 2.5mm hex spacers (also from AB Electronics).  The other three boards use all 4 mounting points.
 
-## Relay output and Opto input boards
+You will have to set the address of each of the PIO boards using solder links.  The lowest address is at the bottom and the highest address is at the top of the stack of boards.
+
+## Relay Output boards and Opto Isolator input boards
+Both types of boards are stacked 4 high with hex section spacers between each.  there are no address settings on each of the interface boards; their duty is set purely by the ribbon cable connection to a port on the PIO boards.  As stated earlier, the address of the PIO Boards is "bottom up" (lowest address at the bottom of the stack).  The Opto Isolator boards are in a similar stack with the 4th board being on the top of the stack.  _However_ this does not hold true for the Relay Boards.  These are stacked with the first board on top and the 4th board at the bottom....  The reason for this is that the ribbon cables from each PIO board go under the stack and pop out "reverse order" on the other side.  Hard to explain but simple when you try to fold them!
+
 Here's a sketch showing the cable colours going to each of the Relay / Opto boards.
 
 ![Plan and cable allocation](https://github.com/LittleFrog1959/ioController/blob/master/photos/Plan.png)
