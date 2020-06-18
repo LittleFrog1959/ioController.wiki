@@ -10,7 +10,7 @@ All the outputs are volt free contacts able to withstand the following;
 There is no transient suppression and so if you're going to drive inductive loads, you'd better fit some externally.
 
 All inputs are rated as follows;
-* &lt; 3VDC (eee, how do you do "greater than" in markdown?) and
+* &gt; 3VDC and
 * < 24VDC
 
 Please don't try to use AC.  All of the inputs are fully floating so don't worry if you need to pick signals from odd ball places in field wiring.
