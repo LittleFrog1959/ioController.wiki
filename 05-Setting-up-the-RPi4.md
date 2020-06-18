@@ -32,6 +32,8 @@ There's a whole world out there of clever configuration options for the RPi4... 
 
 ## Enable SSH
 
+## Stop screen time out (if you want to!)
+
 # Getting GitHub running
 
 # Auto start the application on boot
