@@ -29,9 +29,10 @@ Bottom left of the display you can see 4 labels that change background colour as
 
 # Row I/O page
 ![row IO page](https://github.com/LittleFrog1959/ioController/blob/master/photos/rowIO.png)
-Although the grid IO page might be good enough for your needs, sometimes (especially if you're using a couple of these units and/or you find remembering even the most simple level of indirection difficult) you might appreciate this page.  Without configuration, this page does not do anything.  You need to set up a file on the RPi4 called "rowIO.txt".  This file contains a list which controllers the order in which the I/O points are presented.  In addition you can have a title to name the group.
+Although the grid IO page might be good enough for your needs, sometimes (especially if you're using a couple of these units and/or you find remembering even the most simple level of indirection difficult) you might appreciate this page. 
+Without configuration, this page does not do anything.  You need to set up a file on the RPi4 called "rowIO.txt".  This file contains a list which sets the order in which the I/O points are presented.  In addition you can have a title to name the group.
 
-The format of the rowIO.txt file is described .
+The format of the rowIO.txt file is described [here](https://github.com/LittleFrog1959/ioController/wiki/8-rowIO.txt-file-format).
 
 # Message Page
 I've not bothered to supply a screen shot of this page....  All that happens is that if there's an error in the program, you get a message here.
