@@ -30,5 +30,5 @@ It could be that you want to force an output on or off no matter what the curren
 
 By default I/O has a simple name like "O0,0" (for the first output on the first board).  You can change this to something more meaningful by issuing a command from the Control Port.
 
-It might be useful to group inputs and/or outputs together to represent a particular field device.   This is possible using the row IO page, see detals 
+It might be useful to group inputs and/or outputs together to represent a particular field device.   This is possible using the row IO page, see details [here](https://github.com/LittleFrog1959/ioController/wiki/07-User-Interface)
 
