@@ -5,7 +5,7 @@ The IO Controller is designed to run unattended without any need for configurati
 The whole point of the IO Controller is that it's going to be connected to a Device Under Test.  An output from the DUT would be connected to an input on the IO Controller and an input to the DUT would be connected to an output on the IO Controller.
 
 All the outputs are volt free contacts able to withstand the following;
-* < 240VAC 50Hz
+* &lt; 240VAC 50Hz
 * < 50VDC
 There is no transient suppression and so if you're going to drive inductive loads, you'd better fit some externally.
 
