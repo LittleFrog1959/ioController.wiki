@@ -1,4 +1,4 @@
-I don't really know what I'm doing...  Most of the design and code came from the following sources;
+I only have the vaguest notion of what I'm doing...  Most of the design and code came from the following sources;
 
 # GIT
 I got started with git using this;
