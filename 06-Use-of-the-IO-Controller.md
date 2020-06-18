@@ -12,6 +12,7 @@ There is no transient suppression and so if you're going to drive inductive load
 All inputs are rated as follows;
 * >3VDC and
 * <24VDC
+
 Please don't try to use AC.  All of the inputs are fully floating so don't worry if you need to pick signals from odd ball places in field wiring.
 
 # Typical application
