@@ -26,6 +26,9 @@ https://stackoverflow.com/questions/16188420/tkinter-scrollbar-for-frame
 The colour names that tkInter allows can be viewed quite nicely here;
 http://www.science.smith.edu/dftwiki/index.php/Color_Charts_for_TKinter
 
+Getting text widget row count;
+https://stackoverflow.com/questions/4609382/getting-the-total-number-of-lines-in-a-tkinter-text-widget
+
 The pop up menu was based on this;
 https://stackoverflow.com/questions/12014210/tkinter-app-adding-a-right-click-context-menu
 
