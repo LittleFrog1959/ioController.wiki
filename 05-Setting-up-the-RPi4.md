@@ -358,7 +358,21 @@ Then select;
 * Finish
 
 ## Stop screen time out (if you want to!)
+Fire up a command line interface (like puTTY) and enter the following;
+```
+sudo nano /etc/xdg/lxsession/LXDE/autostart
+```
+Add the following to the bottom of the file;
+@xset s noblank
+@xset s off
+@xset -dpms
 
+Save and exit.
+
+The change takes effect once the machine is re-booted so enter the following if you want to do that now;
+```
+sudo reboot
+```
 # Getting GitHub running
 
 # Auto start the application on boot
