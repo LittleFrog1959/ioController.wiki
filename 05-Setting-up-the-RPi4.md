@@ -125,6 +125,7 @@ The following table explains host names and IP addresses used in my network, you
 |ioController3|192.168.1.63|
 |ioController4|192.168.1.64|
 |testController|192.168.1.65|
+
 Add this to the bottom of the file;
 ```
 interface eth0
@@ -286,6 +287,7 @@ The following table explains host names and IP addresses used in my network, you
 |ioController3|192.168.1.63|
 |ioController4|192.168.1.64|
 |testController|192.168.1.65|
+
 Add this to the bottom of the file;
 ```
 interface eth0
