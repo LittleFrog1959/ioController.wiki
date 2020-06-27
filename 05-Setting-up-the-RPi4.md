@@ -1,9 +1,10 @@
 # Introduction
-This section assumes that you wish to take a brand new RPi4 with its associated SD-Card and load up the operating system, applications and then configure for automated and unattended operation.
+This section assumes that you wish to take a brand new RPi4 with its associated SD-Card and load up the operating system, applications and then configure for automated and unattended operation.  There are two versions of this process described below.  The first is "the old way" I used to use before I found [this way](http://www.straightrunning.com/XmingNotes/pixming.php).  The second method works "headless" and might be useful to you if you have a RPi pre-configured.
 
-There's a whole world out there of clever configuration options for the RPi4... To be honest I don't understand most of them so I just do things by hand.  I've not writen this guide to be key-press-by-key-press... It's just a set of notes on generally how I set everything up.
+# Method 1:  The old way...
+This is the method I used for years before I figured out how to do it "smarter".
 
-# You will need
+## You will need
 1. A built IO Controller including a RPi and SD-Card
 1. (Optional) An account on GitHub
 1. An internet connection
@@ -12,7 +13,7 @@ There's a whole world out there of clever configuration options for the RPi4... 
 1. Win32 Disk Imager
 1. A USB keyboard and mouse
 
-# Setting up the SD-Card
+## Setting up the SD-Card
 1. Pop the SD-Card into the PC
 1. Format the SD-Card using the formatter
 1. Get Raspberry Pi OS.  I got it from [here](https://www.raspberrypi.org/downloads/raspberry-pi-os/)  There are a number of versions...  I simply got the biggest which seemed to have everything a young man could want from an operating system.
@@ -20,11 +21,20 @@ There's a whole world out there of clever configuration options for the RPi4... 
 1. Copy the .ISO file to the SD-Card using the Disk Imager
 1. Remove the SD-Card
 
-# RPi OS basic set up
+## RPi OS basic set up
 1. Connect the USB keyboard and mouse to the RPi4
 1. Pop the SD-Card into the RPi4 and power up
 1. Follow the on-screen prompts to configure the basic settings.  I didn't bother with WiFi but you can if you wish.
 1. Please make sure that you allow the operating system to complete all it's updates
+
+# Method 2:  "Headless"
+## You will need
+1. A built IO Controller including a RPi and SD-Card
+1. (Optional) An account on GitHub
+1. An internet connection
+1. A RPi already running Rasbian
+1. An SD Card reader that you can plug into the RPi
+1. (OPtional) Windows 10 computer with an SD-Card formatter app already loaded
 
 # RPi OS customisation
 
