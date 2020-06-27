@@ -410,3 +410,16 @@ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10
 ```
 
 # Auto start the application on boot
+Start a Command Line Interface and enter the following;
+```
+cd ~
+mkdir .config/autostart
+nano .config/autostart/ioController.desktop
+
+Copy in the following text into the file;
+```
+[Desktop Entry]
+Type=Application
+Name=ioController
+Exec=/usr/bin/python ~/ioController/ioController.py
+```
