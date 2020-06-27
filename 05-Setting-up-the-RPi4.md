@@ -63,7 +63,7 @@ This takes a few minutes.
 ## Copy the OS to the SD-Card
 Now you need to connect your SD-Card reader to a USB port on the RPi.  Once it's connected, find out what device it got loaded as using the following;
 ```
-fdisk -l
+sudo fdisk -l
 ```
 Look for an entry like this;
 ```
