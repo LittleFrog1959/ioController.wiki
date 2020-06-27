@@ -207,13 +207,14 @@ This is just such a pain.  Without this step, I get loads of locale errors...  I
 Edit the enabled locales using the following;
 ```
 sudo nano /etc/locale.gen
-
+'''
 Remove the leading '#' from the following lines;
+```
 en_GB ISO-8859-1
 en_GB.UTF-8 UTF-8
 en_US ISO-8859-1
 en_US.UTF-8 UTF-8
-
+```
 Save and exit.  Then run the following;
 ```
 sudo locale-gen
