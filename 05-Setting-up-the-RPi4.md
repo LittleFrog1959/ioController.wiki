@@ -16,9 +16,9 @@ This is the method I used for years before I figured out how to do it "smarter".
 ## Setting up the SD-Card
 1. Pop the SD-Card into the PC
 1. Format the SD-Card using the formatter
-1. Get Raspberry Pi OS.  I got it from [here](https://www.raspberrypi.org/downloads/raspberry-pi-os/)  There are a number of versions...  I simply got the biggest which seemed to have everything a young man could want from an operating system.
-1. Unzip the file you just got and save to the desktop. This should be a .ISO file.
-1. Copy the .ISO file to the SD-Card using the Disk Imager
+1. Get Raspberry Pi OS.  I got it from [here](https://www.raspberrypi.org/downloads/raspberry-pi-os/)  There are a number of versions...  I simply got the biggest which seemed to have everything a young person could want from an operating system.
+1. Unzip the file you just got and save to the desktop. This should be a .IMG file.
+1. Copy the .IMG file to the SD-Card using the Disk Imager
 1. Remove the SD-Card
 
 ## RPi OS basic set up
@@ -34,7 +34,7 @@ This is the method I used for years before I figured out how to do it "smarter".
 1. An internet connection
 1. A RPi already running Rasbian
 1. An SD Card reader that you can plug into the RPi
-1. (OPtional) Windows 10 computer with an SD-Card formatter app already loaded
+1. (Optional) Windows 10 computer with an SD-Card formatter app already loaded
 
 # RPi OS customisation
 
