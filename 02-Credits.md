@@ -56,3 +56,5 @@ But note that I didn't use the select method...  I just plonked a setblocking ()
 
 # General
 I make extensive use of Xming which is [here](http://www.straightrunning.com/XmingNotes/) and on the same site are the instructions for loading up a RPi headless [here](http://www.straightrunning.com/XmingNotes/pixming.php)
+
+There was a problem with setting locale which I fixed using [this](https://unix.stackexchange.com/questions/269159/problem-of-cant-set-locale-make-sure-lc-and-lang-are-correct)
