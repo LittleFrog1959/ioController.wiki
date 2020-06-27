@@ -41,7 +41,7 @@ This is the method I used for years before I figured out how to do it "smarter".
 I need to declare that this is a total copy of [this](http://www.straightrunning.com/XmingNotes/pixming.php).  All errors and omissions are my fault :).
 
 ## Format the SD-Card
-The first step is optional.  You might want to format the SD-Card before starting the process.  I do this using a Windows 10 computer which is equipped with an SD-Card reader.  Insert the card and fire up Windows File Explorer.  Right click the SD-Card (it's drive F: on my machine) and then select "Format".  Make sure you select "FAT32" as the file system then proceed with the format operation.  Once this is complete, you can leave the Windows 10 computer alone.
+The first step is optional.  You might want to format the SD-Card before starting the process.  I do this using a Windows 10 computer which is equipped with an SD-Card reader.  Insert the card and fire up Windows File Explorer.  Right click the SD-Card (it's drive F: on my machine) and then select "Format".  Make sure you select "FAT32" as the file system then proceed with the format operation.  You are selected FAT32 simply so the device is ease to spot later in the process.  Once the format is complete, you can leave the Windows 10 computer alone.
 
 ## Get the Operating System
 Turning to an existing RPi, start up your browser and get hold of the Operating System you want to use.  I get mine from HERE and I simply pick the biggest one which is not very clever!
