@@ -374,5 +374,38 @@ The change takes effect once the machine is re-booted so enter the following if 
 sudo reboot
 ```
 # Getting GitHub running
+Git comes pre-loaded with the Operating System which makes things a little easier....  That said, there is plenty to go wrong so hang on to your hat...
+
+There are two scenarios described below;
+Loading up a development environment.  You only need this if you're actually going to be changing the code
+Cloning the code from Git.  You need this if you're just going to be loading and using the software
+
+## Development environment
+
+## Clone
+This is fairly simple...  Start up a Command Line Interface and enter the following;
+```
+cd ~
+git clone https://github.com/LittleFrog1959/ioController.git
+```
+That should complete without error.
+
+Then you can make the ioController program run using the following;
+```
+cd ioController
+python3 ioController.py
+```
+You might want to make python 3 the default version of python...  To do that, use the instructions below.  If you do this, then just enter the following to start the program;
+```
+cd ioController
+python ioController.py
+```
+# Making Python 3 the default version
+The ioController program is written in Python 3 but Python 2 is the default.  To change this over, follow these instructions.
+
+Start a Command Line Interface and enter the following;
+```
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10
+```
 
 # Auto start the application on boot
