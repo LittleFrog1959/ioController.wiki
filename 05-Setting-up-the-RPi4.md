@@ -1,6 +1,8 @@
 # Introduction
 This section assumes that you wish to take a brand new RPi4 with its associated SD-Card and load up the operating system, applications and then configure for automated and unattended operation.  There are two versions of this process described below.  The first is "the old way" I used to use before I found [this way](http://www.straightrunning.com/XmingNotes/pixming.php).  The second method works "headless" and might be useful to you if you have a RPi pre-configured.
 
+Once you've got the Operating System loaded and basically set up, there's a final bit of configuration required which is common to both method 1 and 2.
+
 # Method 1:  The old way...
 This is the method I used for years before I figured out how to do it "smarter".
 
