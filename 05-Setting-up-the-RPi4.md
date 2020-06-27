@@ -38,6 +38,225 @@ This is the method I used for years before I figured out how to do it "smarter".
 1. An SD Card reader that you can plug into the RPi
 1. (Optional) Windows 10 computer with an SD-Card formatter app already loaded
 
+The first step is optional.  You might want to format the SD-Card before starting the process.  I do this using a Windows 10 computer which is equipped with an SD-Card reader.  Insert the card and fire up Windows File Explorer.  Right click the SD-Card (it's drive F: on my machine) and then select "Format".  Make sure you select "FAT32" as the file system then proceed with the format operation.  Once this is complete, you can leave the Windows 10 computer alone.
+
+Turning to an existing RPi, start up your browser and get hold of the Operating System you want to use.  I get mine from HERE and I simply pick the biggest one which is not very clever!
+
+Once it's loaded, you should have a file in your Download directory called something like;
+```
+2019-07-10-raspbian-buster-full.zip
+```
+Using a command line session, create a directory to work from and then expand the zip file as follows;
+```
+cd ~
+mkdir os
+cd os
+cp ~/Downloads/2019-07-10-raspbian-buster-full.zip .
+unzip 2019-07-10-raspbian-buster-full.zip
+```
+This takes a few minutes.
+
+Now you need to connect your SD-Card reader to a USB port on the RPi.  Once it's connected, find out what device it got loaded as using the following;
+```
+fdisk -l
+```
+Look for an entry like this;
+```
+Disk /dev/sdb: 29.7 GiB, 31914983424 bytes, 62333952 sectors
+Disk model: MassStorageClass
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0x500a0dff
+```
+The important bit is "/dev/sdb".  Notice how he type is "dos"...  If it's not, then you've got the wrong device.  Be careful here because you could destroy your existing RPi configuration if you get it wrong.
+
+Just in case the SD-Card is mounted, un-mount the it as follows;
+```
+sudo umount /dev/sdb
+```
+This might error with "...not mounted" but don't worry.
+
+Now load the Operating System using the following;
+```
+sudo dd bs=4M if=2019-07-10-raspbian-buster-full.img of=/dev/sdb
+```
+This will take about 15 minutes and should complete with a statement like this;
+```
+1534+0 records in
+1534+0 records out
+6434062336 bytes (6.4 GB, 6.0 GiB) copied, 425.321 s, 15.1 MB/s
+```
+Now issue the following command;
+```
+sync
+```
+
+_It's really important to disconnect the card reader and reconnect it._
+
+The next bit only needs to be completed once..  You're going to mount different parts of the Operating System.  This requires a directory called /media/external.  It's likely that 'media' already exists, but you will have to create 'external' using the following;
+```
+sudo mkdir /media/external
+```
+Then mount the main Operating System partition using the following;
+```
+sudo mount -t ext4 /dev/sdb2 /media/external
+```
+And move to the correct directory using;
+```
+cd /media/external/etc
+```
+We need to edit a couple of files as follows;
+```
+sudo nano dhcpcd.conf
+```
+The following table explains host names and IP addresses used in my network, you'll have to change this to match your environment;
+|----|----|
+|Host name|IP Address|
+|ioController1|192.168.1.61|
+|ioController2|192.168.1.62|
+|ioController3|192.168.1.63|
+|ioController4|192.168.1.64|
+|testController|192.168.1.65|
+Add this to the bottom of the file;
+```
+interface eth0
+static ip_address=192.168.1.61/24
+static routers=192.168.1.1
+static domain_name_servers=192.168.1.1
+```
+
+Save the file and exit the editor (^X Y <RETURN>for me)
+
+Now fix the host name in two places as follows;
+```
+sudo nano hosts
+```
+Change this line;
+```
+127.0.1.1      raspberrypi
+```
+To look like this;
+```
+192.168.1.61    ioController1
+[Change IP address and host name as per the table above]
+```
+Save and exit.
+
+Now we need to do a simple change;
+```
+sudo nano hostname
+```
+Delete the contents of the file and replace with;
+```
+ioController1
+[Change the host name as per the table above]
+```
+Save and exit.
+
+OK, we're done with that partition so un-mount it as follows;
+```
+cd ~
+sudo umount /media/external
+```
+Finally we can simply enable SSH here (repeated below just in case you don't do it now).
+```
+sudo mount -t vfat -o umask=000 /dev/sdb1 /media/external
+cd /media/external
+sudo touch ssh
+```
+Get back to safety and un-mount the boot partition as follows;
+```
+cd ~
+sudo umount /media/external
+```
+That's it!  Remove the SD-Card reader and pop the SD-Card into the new RPi4.
+
+Power up and let the RPi boot. You should be able to ping it and also use puTTY to get an SSH session with it.
+
+Assuming that you have the Touch Screen connected, you will see the X Desktop and a warning message about SSH / passwords.  Ignore this.
+
+Use puTTY to start a command line session with the new machine.  You need to log in as 'pi' with a password of 'raspberry'.
+
+Update and upgrade your software using the following;
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+Then we need to tweak some standard settings.  Enter;
+```
+sudo raspi-config
+```
+Go through the following set up actions;
+* Change the user password (I used 'pi')
+* Localisation options, Change the locale ('All locales' then select 'en_GB.UTF-8')
+* Localisation options, change keyboard layout DOES NOT WORK!!!
+* Interfacing options, enable I2C
+* Advanced options, Expand filesystem
+* Update
+* Finish
+
+Now reboot the computer using;
+```
+sudo reboot
+```
+Now load the X display manager using;
+```
+sudo apt-get install xdm
+```
+During installation you need to select 'xdm' as the display manager
+
+Now you need to amend a couple of X configuration files as follows;
+```
+sudo nano /etc/X11/xdm/xdm-config
+```
+Then search (using ^W) for the following text;
+```
+DisplayManager.requestPort:
+```
+And insert a leading '!' so the line looks like this;
+```
+!DisplayManager.requestPort:    0
+```
+Save and exit
+
+Now use this command line to update the other file;
+```
+sudo /etc/X11/xdm/Xaccess
+```
+Search for the following text
+```
+#any host can get a login window
+```
+And add a '#' to the start of the line so it looks like this;
+```
+#*                                      #any host can get a login window
+```
+Save and exit.
+
+Now enter the following;
+```
+sudo service xdm start
+sudo apt-get install x11-apps
+```
+Finally enter the following to create a new file;
+```
+nano ~/.Xdefaults
+```
+And add this to it
+```
+*customization:-color
+```
+Save and exit.
+
+Now copy that file to the root home directory using;
+```
+sudo cp .Xdefaults /root
+```
+
+That's the basic process complete.
+
 # RPi OS customisation
 
 ## Static IP address
