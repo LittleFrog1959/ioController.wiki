@@ -118,8 +118,8 @@ We need to edit a couple of files as follows;
 sudo nano dhcpcd.conf
 ```
 The following table explains host names and IP addresses used in my network, you'll have to change this to match your environment;
-|----|----|
 |Host name|IP Address|
+|----|----|
 |ioController1|192.168.1.61|
 |ioController2|192.168.1.62|
 |ioController3|192.168.1.63|
@@ -279,8 +279,8 @@ We need to edit a couple of files as follows;
 sudo nano dhcpcd.conf
 ```
 The following table explains host names and IP addresses used in my network, you'll have to change this to match your environment;
-|----|----|
 |Host name|IP Address|
+|----|----|
 |ioController1|192.168.1.61|
 |ioController2|192.168.1.62|
 |ioController3|192.168.1.63|
