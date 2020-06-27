@@ -260,7 +260,7 @@ Save and exit
 
 Now use this command line to update the other file;
 ```
-sudo /etc/X11/xdm/Xaccess
+sudo nano /etc/X11/xdm/Xaccess
 ```
 Search for the following text
 ```
