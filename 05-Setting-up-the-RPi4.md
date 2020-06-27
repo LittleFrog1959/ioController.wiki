@@ -207,7 +207,7 @@ This is just such a pain.  Without this step, I get loads of locale errors...  I
 Edit the enabled locales using the following;
 ```
 sudo nano /etc/locale.gen
-'''
+```
 Remove the leading '#' from the following lines;
 ```
 en_GB ISO-8859-1
