@@ -38,8 +38,12 @@ This is the method I used for years before I figured out how to do it "smarter".
 1. An SD Card reader that you can plug into the RPi
 1. (Optional) Windows 10 computer with an SD-Card formatter app already loaded
 
+I need to declare that this is a total copy of [this](http://www.straightrunning.com/XmingNotes/pixming.php).  All errors and omissions are my fault :).
+
+## Format the SD-Card
 The first step is optional.  You might want to format the SD-Card before starting the process.  I do this using a Windows 10 computer which is equipped with an SD-Card reader.  Insert the card and fire up Windows File Explorer.  Right click the SD-Card (it's drive F: on my machine) and then select "Format".  Make sure you select "FAT32" as the file system then proceed with the format operation.  Once this is complete, you can leave the Windows 10 computer alone.
 
+## Get the Operating System
 Turning to an existing RPi, start up your browser and get hold of the Operating System you want to use.  I get mine from HERE and I simply pick the biggest one which is not very clever!
 
 Once it's loaded, you should have a file in your Download directory called something like;
@@ -56,6 +60,7 @@ unzip 2019-07-10-raspbian-buster-full.zip
 ```
 This takes a few minutes.
 
+## Copy the OS to the SD-Card
 Now you need to connect your SD-Card reader to a USB port on the RPi.  Once it's connected, find out what device it got loaded as using the following;
 ```
 fdisk -l
@@ -95,6 +100,7 @@ sync
 
 _It's really important to disconnect the card reader and reconnect it._
 
+## Setting the IP address and host name
 The next bit only needs to be completed once..  You're going to mount different parts of the Operating System.  This requires a directory called /media/external.  It's likely that 'media' already exists, but you will have to create 'external' using the following;
 ```
 sudo mkdir /media/external
@@ -160,7 +166,9 @@ OK, we're done with that partition so un-mount it as follows;
 cd ~
 sudo umount /media/external
 ```
-Finally we can simply enable SSH here (repeated below just in case you don't do it now).
+
+## Enable SSH
+We can simply enable SSH here (repeated below just in case you don't do it now).
 ```
 sudo mount -t vfat -o umask=000 /dev/sdb1 /media/external
 cd /media/external
@@ -173,6 +181,7 @@ sudo umount /media/external
 ```
 That's it!  Remove the SD-Card reader and pop the SD-Card into the new RPi4.
 
+## Updating the OS
 Power up and let the RPi boot. You should be able to ping it and also use puTTY to get an SSH session with it.
 
 Assuming that you have the Touch Screen connected, you will see the X Desktop and a warning message about SSH / passwords.  Ignore this.
@@ -184,7 +193,9 @@ Update and upgrade your software using the following;
 sudo apt-get update
 sudo apt-get upgrade
 ```
-Then we need to tweak some standard settings.  Enter;
+
+## Configuring the OS
+We need to tweak some standard settings.  Enter;
 ```
 sudo raspi-config
 ```
@@ -193,7 +204,7 @@ Go through the following set up actions;
 * Localisation options, Change the locale ('All locales' then select 'en_GB.UTF-8')
 * Localisation options, change keyboard layout DOES NOT WORK!!!
 * Interfacing options, enable I2C
-* Advanced options, Expand filesystem
+* Advanced options, Expand file system
 * Update
 * Finish
 
@@ -201,6 +212,8 @@ Now reboot the computer using;
 ```
 sudo reboot
 ```
+
+## Loading and configuring the X display manager
 Now load the X display manager using;
 ```
 sudo apt-get install xdm
@@ -258,10 +271,66 @@ sudo cp .Xdefaults /root
 That's the basic process complete.
 
 # RPi OS customisation
+Some of these steps have already been covered if you used 'Method 2' but are repeated here just in case you need to use them some time after the initial installation.
 
 ## Static IP address
+We need to edit a couple of files as follows;
+```
+sudo nano dhcpcd.conf
+```
+The following table explains host names and IP addresses used in my network, you'll have to change this to match your environment;
+|----|----|
+|Host name|IP Address|
+|ioController1|192.168.1.61|
+|ioController2|192.168.1.62|
+|ioController3|192.168.1.63|
+|ioController4|192.168.1.64|
+|testController|192.168.1.65|
+Add this to the bottom of the file;
+```
+interface eth0
+static ip_address=192.168.1.61/24
+static routers=192.168.1.1
+static domain_name_servers=192.168.1.1
+```
+
+Save the file and exit the editor (^X Y <RETURN>for me)
+
+Now fix the host name in two places as follows;
+```
+sudo nano hosts
+```
+Change this line;
+```
+127.0.1.1      raspberrypi
+```
+To look like this;
+```
+192.168.1.61    ioController1
+[Change IP address and host name as per the table above]
+```
+Save and exit.
+
+Now we need to do a simple change;
+```
+sudo nano hostname
+```
+Delete the contents of the file and replace with;
+```
+ioController1
+[Change the host name as per the table above]
+```
+Save and exit.
 
 ## Enable SSH
+Enter the following from a command line session;
+```
+sudo raspi-config
+```
+Then select;
+* Interfacing options
+* Enable SSH
+* Finish
 
 ## Stop screen time out (if you want to!)
 
