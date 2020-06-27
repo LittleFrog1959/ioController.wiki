@@ -226,7 +226,6 @@ sudo raspi-config
 ```
 Go through the following set up actions;
 * Change the user password (I used 'pi')
-* Localisation options, Change the locale ('All locales' then select 'en_GB.UTF-8')
 * Localisation options, change keyboard layout DOES NOT WORK!!!
 * Interfacing options, enable I2C
 * Advanced options, Expand file system
