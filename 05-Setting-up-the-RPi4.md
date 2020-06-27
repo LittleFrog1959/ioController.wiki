@@ -75,7 +75,14 @@ I/O size (minimum/optimal): 512 bytes / 512 bytes
 Disklabel type: dos
 Disk identifier: 0x500a0dff
 ```
-The important bit is "/dev/sdb".  Notice how he type is "dos"...  If it's not, then you've got the wrong device.  Be careful here because you could destroy your existing RPi configuration if you get it wrong.
+The important bit is "/dev/sdb".  Notice how the type is "dos"...  If it's not, then you've got the wrong device.  Be careful here because you could destroy your existing RPi configuration if you get it wrong.
+
+Or if you are using a brand new San-Disk I sometimes see this;
+```
+Device     Boot Start       End   Sectors   Size Id Type
+/dev/sdb1       32768 249737215 249704448 119.1G  7 HPFS/NTFS/exFAT
+```
+Again the important bit is to see something like /dev/sdb1 or maybe /dev/sdc1.
 
 Just in case the SD-Card is mounted, un-mount the it as follows;
 ```
