@@ -53,3 +53,6 @@ https://stackoverflow.com/questions/5308080/python-socket-accept-nonblocking
 But note that I didn't use the select method...  I just plonked a setblocking () in the code before the accept.
 
   - This does not fix another problem that following an accept, the actual receive blocks.  I fixed that by just playing with the same technique above on the object created when the accept happens.
+
+# General
+I make extensive use of Xming which is [here](http://www.straightrunning.com/XmingNotes/) and on the same site are the instructions for loading up a RPi headless [here](http://www.straightrunning.com/XmingNotes/pixming.php)
