@@ -108,7 +108,7 @@ sync
 _It's really important to disconnect the card reader and reconnect it._
 
 ## Setting the IP address and host name
-The next bit only needs to be completed once..  You're going to mount different parts of the Operating System.  This requires a directory called /media/external.  It's likely that 'media' already exists, but you will have to create 'external' using the following;
+The next bit only needs to be completed once.  You're going to mount different parts of the Operating System.  This requires a directory called /media/external.  It's likely that 'media' already exists, but you will have to create 'external' using the following;
 ```
 sudo mkdir /media/external
 ```
