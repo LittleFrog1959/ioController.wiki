@@ -364,7 +364,7 @@ Start a Command Line Interface and enter the following;
 cd ~
 mkdir .config/autostart
 nano .config/autostart/ioController.desktop
-
+```
 Copy in the following text into the file;
 ```
 [Desktop Entry]
