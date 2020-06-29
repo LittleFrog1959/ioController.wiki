@@ -241,62 +241,6 @@ Now reboot the computer using;
 ```
 sudo reboot
 ```
-
-## Loading and configuring the X display manager
-Now load the X display manager using;
-```
-sudo apt-get install xdm
-```
-During installation you need to select 'xdm' as the display manager
-
-Now you need to amend a couple of X configuration files as follows;
-```
-sudo nano /etc/X11/xdm/xdm-config
-```
-Then search (using ^W) for the following text;
-```
-DisplayManager.requestPort:
-```
-And insert a leading '!' so the line looks like this;
-```
-!DisplayManager.requestPort:    0
-```
-Save and exit
-
-Now use this command line to update the other file;
-```
-sudo nano /etc/X11/xdm/Xaccess
-```
-Search for the following text
-```
-#any host can get a login window
-```
-And add a '#' to the start of the line so it looks like this;
-```
-#*                                      #any host can get a login window
-```
-Save and exit.
-
-Now enter the following;
-```
-sudo service xdm start
-sudo apt-get install x11-apps
-```
-Finally enter the following to create a new file;
-```
-nano ~/.Xdefaults
-```
-And add this to it
-```
-*customization:-color
-```
-Save and exit.
-
-Now copy that file to the root home directory using;
-```
-sudo cp .Xdefaults /root
-```
-
 That's the basic process complete.
 
 # RPi OS customisation
