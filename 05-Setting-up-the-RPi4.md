@@ -309,15 +309,21 @@ Then select;
 ## Stop screen time out (if you want to!)
 Fire up a command line interface (like puTTY) and enter the following;
 ```
-sudo nano /etc/xdg/lxsession/LXDE/autostart
+ sudo nano /etc/lightdm/lightdm.conf
 ```
-Add the following to the bottom of the file;
+Carefully search for the section starting with the text;
 ```
-@xset s noblank
-@xset s off
-@xset -dpms
+[Seat:*]
 ```
-Save and exit.
+Once you've found that, search down for the line looking like this;
+```
+# xserver-command=X
+```
+And change it to read like this;
+```
+xserver-command=X -s 0 -dpms
+```
+This will make the screen timeout zero minutes and turn off VESA signalling.  Save and exit.
 
 The change takes effect once the machine is re-booted so enter the following if you want to do that now;
 ```
