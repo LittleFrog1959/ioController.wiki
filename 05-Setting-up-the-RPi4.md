@@ -231,7 +231,8 @@ sudo raspi-config
 ```
 Go through the following set up actions;
 * Change the user password (I used 'pi')
-* Localisation options, change keyboard layout DOES NOT WORK!!!
+* Boot options: Selection Desktop / CLI and ensure that "Desktop / Auto login" is selected.  Disable the splash screen
+* Localisation options, change keyboard layout
 * Interfacing options, enable I2C
 * Advanced options, Expand file system
 * Update
