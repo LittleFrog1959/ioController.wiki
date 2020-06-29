@@ -1,7 +1,11 @@
 # Introduction
-This section assumes that you wish to take a brand new RPi4 with its associated SD-Card and load up the operating system, applications and then configure for automated and unattended operation.  There are two versions of this process described below.  The first is "the old way" I used to use before I found [this way](http://www.straightrunning.com/XmingNotes/pixming.php).  The second method works "headless" and might be useful to you if you have a RPi pre-configured.
+This section assumes that you wish to take a brand new RPi4 with its associated SD-Card and load up the operating system, applications and then configure for automated and unattended operation.  There are three versions of this process described below.
+* The first is "the old way" I used to use before I found [this way](http://www.straightrunning.com/XmingNotes/pixming.php).
+* The second method works "headless" and might be useful to you if you have a RPi pre-configured.
 
 Once you've got the Operating System loaded and basically set up, there's a final bit of configuration required which is common to both method 1 and 2.
+
+* Finally I've included a third option which saves on download time because it simply copies one SD-Card to another...  So it's only any use when you have used one of the other methods first.  I got this method from [here](https://computers.tutsplus.com/articles/how-to-clone-your-raspberry-pi-sd-cards-with-windows--mac-59294) and you might want to check that out if you can't understand my short-form way of writing.
 
 # Method 1:  The old way...
 This is the method I used for years before I figured out how to do it "smarter".
@@ -28,6 +32,7 @@ This is the method I used for years before I figured out how to do it "smarter".
 1. Pop the SD-Card into the RPi4 and power up
 1. Follow the on-screen prompts to configure the basic settings.  I didn't bother with WiFi but you can if you wish.
 1. Please make sure that you allow the operating system to complete all it's updates
+1. Once this is complete, you need to move to the section below titled 'RPi Customisation'
 
 # Method 2:  "Headless"
 ## You will need
@@ -423,3 +428,11 @@ Type=Application
 Name=ioController
 Exec=/usr/bin/python ~/ioController/ioController.py
 ```
+# Method 3:  Cloning SD-Cards
+Once you have a working SD-Card, it's an easy matter to clone them.  You'll need;
+1. A built IO Controller including a RPi and SD-Card
+1. A PC running Windows 10.  It must have an SD Card slot.  You can use Linux but I don't know some of the commands to use.
+1. Win32 Disk Imager
+
+## Formatting the SD-Card
+
