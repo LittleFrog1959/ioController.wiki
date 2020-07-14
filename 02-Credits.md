@@ -10,6 +10,8 @@ https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting
 Removing the need to enter username & password every time I push;
 https://stackoverflow.com/questions/8588768/how-do-i-avoid-the-specification-of-the-username-and-password-at-every-git-push
 
+If you follow those instructions, don't forget to change the URL of the repo to a form that accepts SSH.  This is described in part 3 of the recommended answer.
+
 # Hardware
 The I/O part of the project is based on AB Electronics boards, for example this;
 https://www.abelectronics.co.uk/p/54/io-pi-plus
