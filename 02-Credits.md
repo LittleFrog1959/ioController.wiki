@@ -12,6 +12,8 @@ https://stackoverflow.com/questions/8588768/how-do-i-avoid-the-specification-of-
 
 If you follow those instructions, don't forget to change the URL of the repo to a form that accepts SSH.  This is described in part 3 of the recommended answer.
 
+Adding some kind of version number to the program; https://softwareengineering.stackexchange.com/questions/141973/how-do-you-achieve-a-numeric-versioning-scheme-with-git
+
 # Hardware
 The I/O part of the project is based on AB Electronics boards, for example this;
 https://www.abelectronics.co.uk/p/54/io-pi-plus
